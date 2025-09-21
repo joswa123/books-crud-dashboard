@@ -1,0 +1,14 @@
+#root,html,body {
+  @apply h-screen overflow-hidden ;
+}
+
+@media (min-width: 640px) {
+  #root,HTML, body {
+    @apply overflow-auto;
+  }
+}
+@media (max-width: 640px) {
+  #root {
+    @apply overflow-x-auto;
+  }
+}

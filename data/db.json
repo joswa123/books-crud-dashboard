@@ -1,0 +1,252 @@
+{
+  "books": [
+    {
+      "id": "1",
+      "title": "The Great Gatsby",
+      "author": "F. Scott Fitzgerald",
+      "genre": "Fiction",
+      "publishedYear": 1925,
+      "status": "Available"
+    },
+    {
+      "id": "2",
+      "title": "To Kill a Mockingbird",
+      "author": "Harper Lee",
+      "genre": "Fiction",
+      "publishedYear": 1960,
+      "status": "Issued"
+    },
+    {
+      "id": "3",
+      "title": "1984",
+      "author": "George Orwell",
+      "genre": "Dystopian",
+      "publishedYear": 1949,
+      "status": "Available"
+    },
+    {
+      "id": "4",
+      "title": "Pride and Prejudice",
+      "author": "Jane Austen",
+      "genre": "Romance",
+      "publishedYear": 1813,
+      "status": "Available"
+    },
+    {
+      "id": "5",
+      "title": "The Hobbit",
+      "author": "J.R.R. Tolkien",
+      "genre": "Fantasy",
+      "publishedYear": 1937,
+      "status": "Issued"
+    },
+    {
+      "id": "6",
+      "title": "Moby Dick",
+      "author": "Herman Melville",
+      "genre": "Adventure",
+      "publishedYear": 1851,
+      "status": "Available"
+    },
+    {
+      "id": "7",
+      "title": "War and Peace",
+      "author": "Leo Tolstoy",
+      "genre": "Historical",
+      "publishedYear": 1869,
+      "status": "Issued"
+    },
+    {
+      "id": "8",
+      "title": "The Catcher in the Rye",
+      "author": "J.D. Salinger",
+      "genre": "Fiction",
+      "publishedYear": 1951,
+      "status": "Available"
+    },
+    {
+      "id": "9",
+      "title": "The Alchemist",
+      "author": "Paulo Coelho",
+      "genre": "Adventure",
+      "publishedYear": 1988,
+      "status": "Available"
+    },
+    {
+      "id": "10",
+      "title": "Animal Farm",
+      "author": "George Orwell",
+      "genre": "Satire",
+      "publishedYear": 1945,
+      "status": "Issued"
+    },
+    {
+      "id": "11",
+      "title": "Crime and Punishment",
+      "author": "Fyodor Dostoevsky",
+      "genre": "Philosophical",
+      "publishedYear": 1866,
+      "status": "Available"
+    },
+    {
+      "id": "12",
+      "title": "Brave New World",
+      "author": "Aldous Huxley",
+      "genre": "Dystopian",
+      "publishedYear": 1932,
+      "status": "Issued"
+    },
+    {
+      "id": "13",
+      "title": "The Odyssey",
+      "author": "Homer",
+      "genre": "Epic",
+      "publishedYear": -800,
+      "status": "Available"
+    },
+    {
+      "id": "14",
+      "title": "Jane Eyre",
+      "author": "Charlotte Brontë",
+      "genre": "Romance",
+      "publishedYear": 1847,
+      "status": "Available"
+    },
+    {
+      "id": "15",
+      "title": "Wuthering Heights",
+      "author": "Emily Brontë",
+      "genre": "Gothic",
+      "publishedYear": 1847,
+      "status": "Issued"
+    },
+    {
+      "id": "16",
+      "title": "The Divine Comedy",
+      "author": "Dante Alighieri",
+      "genre": "Epic Poetry",
+      "publishedYear": 1320,
+      "status": "Available"
+    },
+    {
+      "id": "17",
+      "title": "Les Misérables",
+      "author": "Victor Hugo",
+      "genre": "Historical",
+      "publishedYear": 1862,
+      "status": "Available"
+    },
+    {
+      "id": "18",
+      "title": "The Iliad",
+      "author": "Homer",
+      "genre": "Epic",
+      "publishedYear": -750,
+      "status": "Issued"
+    },
+    {
+      "id": "19",
+      "title": "Don Quixote",
+      "author": "Miguel de Cervantes",
+      "genre": "Adventure",
+      "publishedYear": 1605,
+      "status": "Available"
+    },
+    {
+      "id": "20",
+      "title": "The Brothers Karamazov",
+      "author": "Fyodor Dostoevsky",
+      "genre": "Philosophical",
+      "publishedYear": 1880,
+      "status": "Available"
+    },
+    {
+      "id": "21",
+      "title": "Dracula",
+      "author": "Bram Stoker",
+      "genre": "Horror",
+      "publishedYear": 1897,
+      "status": "Issued"
+    },
+    {
+      "id": "22",
+      "title": "The Lord of the Rings",
+      "author": "J.R.R. Tolkien",
+      "genre": "Fantasy",
+      "publishedYear": 1954,
+      "status": "Available"
+    },
+    {
+      "id": "23",
+      "title": "Frankenstein",
+      "author": "Mary Shelley",
+      "genre": "Horror",
+      "publishedYear": 1818,
+      "status": "Available"
+    },
+    {
+      "id": "24",
+      "title": "The Little Prince",
+      "author": "Antoine de Saint-Exupéry",
+      "genre": "Children",
+      "publishedYear": 1943,
+      "status": "Issued"
+    },
+    {
+      "id": "25",
+      "title": "Harry Potter and the Sorcerer’s Stone",
+      "author": "J.K. Rowling",
+      "genre": "Fantasy",
+      "publishedYear": 1997,
+      "status": "Available"
+    },
+    {
+      "id": "26",
+      "title": "The Kite Runner",
+      "author": "Khaled Hosseini",
+      "genre": "Drama",
+      "publishedYear": 2003,
+      "status": "Issued"
+    },
+    {
+      "id": "27",
+      "title": "The Da Vinci Code",
+      "author": "Dan Brown",
+      "genre": "Thriller",
+      "publishedYear": 2003,
+      "status": "Available"
+    },
+    {
+      "id": "28",
+      "title": "Life of Pi",
+      "author": "Yann Martel",
+      "genre": "Adventure",
+      "publishedYear": 2001,
+      "status": "Available"
+    },
+    {
+      "id": "29",
+      "title": "A Game of Thrones",
+      "author": "George R.R. Martin",
+      "genre": "Fantasy",
+      "publishedYear": 1996,
+      "status": "Issued"
+    },
+    {
+      "id": "30",
+      "title": "The Hunger Games",
+      "author": "Suzanne Collins",
+      "genre": "Dystopian",
+      "publishedYear": 2008,
+      "status": "Available"
+    },
+    {
+      "id": "913d",
+      "title": "joswa,sbio",
+      "author": "suru",
+      "publishedYear": 2025,
+      "genre": "Fantasy",
+      "status": "Available"
+    }
+  ]
+}
